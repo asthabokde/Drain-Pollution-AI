@@ -1,0 +1,22 @@
+# Deep Learning Framework for Image Detection and Classification
+tensorflow              # Ya (Or) pytorch (choose one)
+# keras                   # Agar aap TensorFlow ke saath Keras use kar rahe hain
+# torchvision             # Agar aap PyTorch ke saath hain
+
+# Data Handling and Analysis (Trend Analysis ke liye)
+pandas                  # CSV files, historical data handling ke liye
+numpy                   # Mathematical operations ke liye
+
+# Computer Vision (Image Processing)
+opencv-python           # Images ko read, resize aur process karne ke liye
+
+# Machine Learning (Trend Analysis aur utility ke liye)
+scikit-learn            # Metrics, splitting data, aur basic ML models ke liye
+statsmodels             # Agar aap traditional time series models (jaise ARIMA) use kar rahe hain
+
+# Visualization
+matplotlib              # Plotting graphs aur visualizations ke liye
+seaborn                 # Advanced visualizations ke liye
+
+# Jupyiter Notebook Support (Agar notebooks use kar rahe hain)
+jupyter
